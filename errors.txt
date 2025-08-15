@@ -1,0 +1,18 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/script.rpy", line 593: expected statement.
+    matrixtransform ScaleMatrix(2.53, 1.42, 1.0)
+                               ^
+
+File "game/script.rpy", line 594: expected statement.
+    matrixcolor InvertMatrix(0.95)*ContrastMatrix(1.0)*SaturationMatrix(1.0)*BrightnessMatrix(0.0)*HueMatrix(0.0)
+                            ^
+
+File "game/script.rpy", line 597: Line is indented, but the preceding window show statement statement does not expect a block. Please check this line's indentation. You may have forgotten a colon (:).
+    pause
+    ^
+
+Ren'Py Version: Ren'Py 8.3.7.25031702
+Fri May  9 03:28:20 2025
